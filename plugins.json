@@ -1,0 +1,23 @@
+[
+  {
+    "apiVersion": 1,
+    "authors": [
+      "Layara"
+    ],
+    "description": "Moviebox CloudX test extension",
+    "fileHash": "sha256-66248c4ae03c9278aa45f9facc67ca0c0d329d102daa33ecf0cd048d48753e1f",
+    "fileSize": 80390,
+    "iconUrl": null,
+    "internalName": "moviebox",
+    "language": "en",
+    "name": "Moviebox",
+    "repositoryUrl": "https://github.com/mabduljalil/layara-providers",
+    "status": 1,
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "url": "https://raw.githubusercontent.com/mabduljalil/layara-providers/main/extensions/moviebox.cs3",
+    "version": 1
+  }
+]
