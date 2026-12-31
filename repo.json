@@ -1,0 +1,8 @@
+{
+  "description": "Layara CloudStream extension repository",
+  "manifestVersion": 1,
+  "name": "Layara Providers",
+  "pluginLists": [
+    "https://raw.githubusercontent.com/mabduljalil/layara-providers/main/plugins.json"
+  ]
+}
