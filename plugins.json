@@ -58,6 +58,7 @@
     "internalName": "pencurimovie",
     "language": "id",
     "name": "Pencurimovie",
+    "primaryProvider": "Hyx",
     "repositoryUrl": "https://github.com/mabduljalil/layara-providers",
     "status": 1,
     "tvTypes": [
