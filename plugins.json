@@ -67,5 +67,27 @@
     ],
     "url": "https://raw.githubusercontent.com/mabduljalil/layara-providers/main/extensions/pencurimovie.cs3",
     "version": 1
+  },
+  {
+    "apiVersion": 1,
+    "authors": [
+      "streamcraftlabs"
+    ],
+    "description": "Unified TMDB provider for global Movies, TV Series, Asian Dramas, and Anime up to 4K via VidRock (Atlas), VidNest (FlixHQ), VidLink, VixSrc, KissKH, Asiaflix, and HiAnime with built-in multi-language subtitles",
+    "fileHash": "sha256-5a762343041cac01b6d7735ada600ea6bd9ca29baaa58ef0d474d2dec2584097",
+    "fileSize": 302506,
+    "iconUrl": "https://www.google.com/s2/favicons?domain=www.themoviedb.org&sz=%size%",
+    "internalName": "tmdbstream",
+    "language": "en",
+    "name": "TMDBStream",
+    "repositoryUrl": "https://github.com/mabduljalil/layara-providers",
+    "status": 1,
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "Anime"
+    ],
+    "url": "https://raw.githubusercontent.com/mabduljalil/layara-providers/main/extensions/tmdbstream.cs3",
+    "version": 70
   }
 ]
