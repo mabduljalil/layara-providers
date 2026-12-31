@@ -2,14 +2,14 @@
   {
     "apiVersion": 1,
     "authors": [
-      "Layara"
+      "Asm0d3usX"
     ],
-    "description": "Moviebox CloudX test extension",
+    "description": "📺 Streaming Movie and TV Series",
     "fileHash": "sha256-66248c4ae03c9278aa45f9facc67ca0c0d329d102daa33ecf0cd048d48753e1f",
     "fileSize": 80390,
-    "iconUrl": null,
+    "iconUrl": "https://i.ibb.co.com/YFbP1FSr/icon.png",
     "internalName": "moviebox",
-    "language": "en",
+    "language": "id",
     "name": "Moviebox",
     "primaryProvider": "Moviebox",
     "repositoryUrl": "https://github.com/mabduljalil/layara-providers",
