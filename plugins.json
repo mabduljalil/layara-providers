@@ -11,6 +11,7 @@
     "internalName": "moviebox",
     "language": "en",
     "name": "Moviebox",
+    "primaryProvider": "Moviebox",
     "repositoryUrl": "https://github.com/mabduljalil/layara-providers",
     "status": 1,
     "tvTypes": [
