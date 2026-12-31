@@ -33,6 +33,7 @@
     "internalName": "cinestream",
     "language": "en",
     "name": "CineStream",
+    "primaryProvider": "CineStream",
     "repositoryUrl": "https://github.com/mabduljalil/layara-providers",
     "status": 1,
     "tvTypes": [
