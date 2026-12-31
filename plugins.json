@@ -19,5 +19,28 @@
     ],
     "url": "https://raw.githubusercontent.com/mabduljalil/layara-providers/main/extensions/moviebox.cs3",
     "version": 1
+  },
+  {
+    "apiVersion": 1,
+    "authors": [
+      "megix"
+    ],
+    "description": "One stop solution for Movies, Series, Anime, AsianDrama and Torrents",
+    "fileHash": "sha256-30dc643628702d6b2fe139339e59996783c95a0c1d41efe0a31872ae4d10908b",
+    "fileSize": 695013,
+    "iconUrl": null,
+    "internalName": "cinestream",
+    "language": "en",
+    "name": "CineStream",
+    "repositoryUrl": "https://github.com/mabduljalil/layara-providers",
+    "status": 1,
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "AsianDrama",
+      "Anime"
+    ],
+    "url": "https://raw.githubusercontent.com/mabduljalil/layara-providers/main/extensions/cinestream.cs3",
+    "version": 487
   }
 ]
