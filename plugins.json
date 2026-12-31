@@ -12,7 +12,7 @@
     "language": "en",
     "name": "Moviebox",
     "repositoryUrl": "https://github.com/mabduljalil/layara-providers",
-    "status": 0,
+    "status": 1,
     "tvTypes": [
       "Movie",
       "TvSeries"
