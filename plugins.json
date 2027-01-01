@@ -15,6 +15,7 @@
     "repositoryUrl": "https://github.com/mabduljalil/layara-providers",
     "status": 1,
     "tvTypes": [
+      "Anime",
       "Movie",
       "TvSeries"
     ],
