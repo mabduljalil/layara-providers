@@ -60,7 +60,7 @@
     "name": "Pencurimovie",
     "primaryProvider": "Hyx",
     "repositoryUrl": "https://github.com/mabduljalil/layara-providers",
-    "status": 1,
+    "status": 0,
     "tvTypes": [
       "Movie",
       "TvSeries"
