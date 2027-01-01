@@ -82,7 +82,7 @@
     "language": "en",
     "name": "TMDBStream",
     "repositoryUrl": "https://github.com/mabduljalil/layara-providers",
-    "status": 0,
+    "status": 1,
     "tvTypes": [
       "Movie",
       "TvSeries",
