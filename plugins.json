@@ -54,13 +54,13 @@
     "description": "📺 Streaming Movie and TV Series",
     "fileHash": "sha256-21060e44e73398f189700f39d02fe238228a7c678a5732fd6f0171cea5ddef87",
     "fileSize": 16517,
-    "iconUrl": "https://i.ibb.co.com/Y7dqMBrr/pencurimovie.png",
+    "iconUrl": null,
     "internalName": "pencurimovie",
     "language": "id",
     "name": "Pencurimovie",
     "primaryProvider": "Hyx",
     "repositoryUrl": "https://github.com/mabduljalil/layara-providers",
-    "status": 0,
+    "status": 1,
     "tvTypes": [
       "Movie",
       "TvSeries"
