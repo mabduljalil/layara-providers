@@ -38,10 +38,9 @@
     "repositoryUrl": "https://github.com/mabduljalil/layara-providers",
     "status": 1,
     "tvTypes": [
+      "Anime",
       "Movie",
-      "TvSeries",
-      "AsianDrama",
-      "Anime"
+      "TvSeries"
     ],
     "url": "https://raw.githubusercontent.com/mabduljalil/layara-providers/main/extensions/cinestream.cs3",
     "version": 487
